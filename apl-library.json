@@ -1,0 +1,20 @@
+{
+  "name": "cirq_ionq",
+  "package": "cirq-ionq",
+  "version": "1.0.0",
+  "title": "مكتبة cirq_ionq للغة APL",
+  "description": "مكتبة cirq_ionq للغة APL. كلمات عربية للغة APL تلف حزمة cirq_ionq.",
+  "entry": "cirq_ionq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cirq-ionq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cirq_ionq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cirq_ionq"
+}
