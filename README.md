@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cirq_ionq للغة APL
 
 مكتبة cirq_ionq للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cirq_ionq`.
